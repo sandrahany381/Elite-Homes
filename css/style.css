@@ -1,0 +1,300 @@
+*{
+    box-sizing: border-box;
+}
+:root{
+    --accent:#7E3FEE;
+}
+body{
+    padding-top: 56px;
+}
+.navbar {
+    
+    --bs-navbar-hover-color: var(--accent);
+    --bs-navbar-active-color: var(--accent);
+    --bs-navbar-toggler-border-color: white;
+    
+
+
+}
+.text-primary{
+    color: var(--accent); 
+}
+.navbar .contact{
+    position: relative;
+}
+
+.navbar a.contact::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 2px;
+    width: 0;
+    height: 2px;
+    background-color: #7E3FEE;
+    transition: 0.3s ;
+}
+
+.navbar a.contact:hover::after {
+    width: 100%;
+}
+
+
+
+
+
+
+.navbar .faq{
+    position: relative;
+}
+
+.navbar .faq::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 2px;
+    width: 0;
+    height: 2px;
+    background-color: #7E3FEE;
+    transition: 0.3s ;
+}
+
+.navbar .faq:hover::after {
+    width: 100%;
+}
+
+
+
+
+
+
+.navbar .testimonials{
+    position: relative;
+}
+
+.navbar .testimonials::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 2px;
+    width: 0;
+    height: 2px;
+    background-color: #7E3FEE;
+    transition: 0.3s ;
+}
+
+.navbar .testimonials:hover::after {
+    width: 100%;
+}
+
+
+
+
+
+.navbar .services{
+    position: relative;
+}
+
+.navbar a.services::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 2px;
+    width: 0;
+    height: 2px;
+    background-color: #7E3FEE;
+    transition: 0.3s ;
+}
+
+.navbar a.services:hover::after {
+    width: 100%;
+}
+
+
+
+
+.navbar .properties{
+    position: relative;
+}
+
+.navbar a.properties::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 2px;
+    width: 0;
+    height: 2px;
+    transition: 0.3s ;
+}
+
+.navbar a.properties:hover::after {
+    width: 100%;
+}
+
+
+
+
+.navbar .home{
+    position: relative;
+}
+
+.navbar a.home::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 2px;
+    width: 0;
+    height: 2px;
+    background-color: #7E3FEE;
+    transition: 0.3s ;
+}
+
+.navbar a.home:hover::after {
+    width: 100%;
+}
+.btn-primary {
+ --bs-btn-color: #fff;
+ --bs-btn-bg: var(--accent);
+ --bs-btn-border-color: var(--accent);
+ --bs-btn-hover-color: #fff;
+ --bs-btn-hover-bg: #0b5ed7;
+ --bs-btn-hover-border-color: #0a58ca;
+ --bs-btn-focus-shadow-rgb: 49, 132, 253;
+ --bs-btn-active-color: #fff;
+ --bs-btn-active-bg: #0a58ca;
+ --bs-btn-active-border-color: #0a53be;
+ --bs-btn-active-shadow: inset 0 3px 5px rgba(0, 0, 0, 0.125);
+ --bs-btn-disabled-color: #fff;
+ --bs-btn-disabled-bg: #0d6efd;
+ --bs-btn-disabled-border-color: #0d6efd;
+}
+.bg-primary {
+    --bs-bg-opacity: 1;
+    background-color: var(--accent) !important
+}
+.hero .card{
+    height: calc(100vh - 56px);
+}
+.hero img{
+    filter: brightness(0.5);
+    height: calc(100vh - 56px);
+  
+  
+
+}
+.hero::before{
+    content: "";
+    position: absolute;
+    inset: 0;
+    height: calc(100vh - 56px);
+    background: rgba(90, 0, 170, 0.65);
+    z-index: 1;
+}
+
+.hero .container{
+    position: relative;
+    z-index: 2;
+}
+
+
+.features{
+    background-color: #F9FAFB;
+}
+.faq{
+    background-color: #F9FAFB;
+}
+
+
+
+.dropdown-menu{
+    left: 0;
+    right: 0;
+    width: 100%;
+}
+
+.dropdown-menu img{
+    object-fit: cover;
+}
+.carousel-indicators [data-bs-target] {
+   
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+  
+}
+.accordion-button:focus {
+    box-shadow: none;
+    border-color: transparent;
+}
+.accordion-button:not(.collapsed) {
+    background-color: white !important;
+    color: black !important;
+    box-shadow: none !important;
+}
+.test-bg{
+    background-color: #57178E;
+}
+.bg-pink{
+    background-color: #ED7A9F;
+}
+.text-pink{
+    color:#ED7A9F ;
+}
+.bg-blue{
+    background-color: #584EFC;
+}
+.text-blue{
+    color:#584EFC ;
+}
+
+.parent {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    grid-template-rows: repeat(10, 1fr);
+    gap: 8px;
+}
+.services .col-2 button{
+    background-color: #EDE9FE;
+}
+    
+
+
+
+
+.contact-info .card{
+    background-color: #F5F6F8;
+}
+.div4 button{
+    background-color: #A944FC;
+}
+.line{
+    border-bottom: 1px solid gray;
+}
+.footer button{
+    background-color: #662F9B;
+}
+.footer{
+    background-color: #501796;
+}
+.form input{
+    background-color: #F9FAFB;
+}
+.form span{
+    color: red;
+}
+.form{
+    border: 1px solid rgb(211, 208, 208);
+    border-radius: 5px;
+}
+textarea{
+    background-color: #F9FAFB;
+}
+select{
+    background-color: #F9FAFB;
+}
+.help-center{
+    background-color: #F9F4FF;
+    border-color: #E6E0FF;
+}
+.contact-us{
+     border-color: #E6E0FF;
+}
